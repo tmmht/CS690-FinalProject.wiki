@@ -9,16 +9,4 @@ UC1: Collect passenger data
 [FR2: A driver shall clock-in](https://github.com/hergin/CS690-BusShuttleProject/issues/1)
 ...
 
-+---------------------------------------+
-|       Bus Shuttle System UI           |
-+---------------------------------------+
-| [1] Driver Login                      |
-|     - Username: [________]            |
-|     - Password: [________]            |
-|     - [ Login Button ]                |
-+---------------------------------------+
-| [2] Manager Options                   |
-|     - View Reports                    |
-|     - Set Route Frequencies           |
-|     - Export Data                     |
-+---------------------------------------+
+(https://excalidraw.com/#json=mtlA0MEqOQ2RvLrictCvo,TSx6QEUI3ynmpp_QUxDGbA)
