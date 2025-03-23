@@ -6,8 +6,8 @@ We create a software that helps increasing/decreasing bus shuttle frequency base
 Use Cases
 UC1: Collect passenger data
 ...
-[FR2: A driver shall clock-in](https://github.com/hergin/CS690-BusShuttleProject/issues/1)
+[FR2: A driver shall clock-in](https://github.com/tmmht/CS690-FinalProject/issues/2)
 ...
 
 
-<image src="https://github.com/user-attachments/assets/b3ae2fab-24ff-4640-a0ca-4b3528abb642" style="width: 100px;">
+<image src="https://github.com/user-attachments/assets/b3ae2fab-24ff-4640-a0ca-4b3528abb642" style="width: 100px;" />
