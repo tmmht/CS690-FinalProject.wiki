@@ -9,4 +9,4 @@ UC1: Collect passenger data
 [FR2: A driver shall clock-in](https://github.com/hergin/CS690-BusShuttleProject/issues/1)
 ...
 
-(https://excalidraw.com/#json=mtlA0MEqOQ2RvLrictCvo,TSx6QEUI3ynmpp_QUxDGbA)
+![CS690-BusShuttleProject_PrototypeUI](https://github.com/user-attachments/assets/b3ae2fab-24ff-4640-a0ca-4b3528abb642)
