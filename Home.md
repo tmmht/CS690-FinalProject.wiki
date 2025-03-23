@@ -10,4 +10,4 @@ UC1: Collect passenger data
 ...
 
 
-<image src="https://github.com/user-attachments/assets/b3ae2fab-24ff-4640-a0ca-4b3528abb642" style="width: 300px;">
+<image src="https://github.com/user-attachments/assets/b3ae2fab-24ff-4640-a0ca-4b3528abb642" style="width: 100px;">
