@@ -75,3 +75,49 @@ Diagram represents user viewing goal stats, system calculating streaks, and awar
 <img width="300px" src="https://github.com/user-attachments/assets/dc9e8373-4b1a-475b-a19d-a26076658256"/>
 
 # UI Design
+
+## Main Screen
+==== SkillHabit Tracker ====
+1. Add New Learning Goal
+2. View Goals & Progress
+3. Mark Goal as Completed
+4. View Summary Statistics
+5. Exit
+Select an option: _
+
+## Add Goal Screen
+--- Add New Goal ---
+Enter Goal Name (e.g., Vocabulary Practice): ____________________
+Enter Category (e.g., Language, Coding): ____________________
+Frequency (Daily / Weekly): ________________
+Duration (in days): _______
+
+[1] Save
+[2] Cancel
+
+## Log Progress Screen
+--- Mark Goal as Completed ---
+Select a goal to mark as completed:
+
+1. English Vocabulary (🔥 6-day streak)
+2. Coding Practice (🔥 2-week streak)
+3. Reading Habit
+
+Enter the goal number: _
+
+✔️ Progress logged successfully!
+Keep it up!!!
+
+# View Progress Screen
+[Vocabulary]
+- Total Completions: 12
+- Current Streak: 6 days
+- Longest Streak: 6 days
+- Badges: 🏅 7-Day Streak
+
+[Coding Practice]
+- Total Completions: 5
+- Current Streak: 2 weeks
+- Badges: None
+
+[Back to Menu]
