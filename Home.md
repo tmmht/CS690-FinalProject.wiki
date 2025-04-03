@@ -56,4 +56,5 @@ Encourage motivation with visual feedback like streaks and badges.
 The system will be developed in C# using .NET 8
 
 
-
+# Domain Model 
+<img src="https://github.com/user-attachments/assets/a417e986-ed5e-4bea-99af-6651c949c577"/>
