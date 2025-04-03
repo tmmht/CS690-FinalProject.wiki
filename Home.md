@@ -58,3 +58,15 @@ The system will be developed in C# using .NET 8
 
 # Domain Model 
 <img src="https://github.com/user-attachments/assets/a417e986-ed5e-4bea-99af-6651c949c577"/>
+
+# Activity Diagrams
+<img src="https://github.com/user-attachments/assets/b68e8a97-6d46-4b7d-9aff-c3a76f16a0e5"/>
+
+UC1: Add and manage learning goals
+Diagram shows user entering goal details, frequency, category, saving to system.
+
+UC2: Track daily learning progress
+Diagram includes user selecting goal, marking it completed, system saving log, updating streak.
+
+UC3: View progress and motivation tools
+Diagram represents user viewing goal stats, system calculating streaks, and awarding badges.
