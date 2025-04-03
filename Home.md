@@ -57,7 +57,7 @@ The system will be developed in C# using .NET 8
 
 
 # Domain Model 
-<img width="300px" src="https://github.com/user-attachments/assets/a417e986-ed5e-4bea-99af-6651c949c577"/>
+<img width="500px" src="https://github.com/user-attachments/assets/a417e986-ed5e-4bea-99af-6651c949c577"/>
 
 # Activity Diagrams
 <img width="300px" src="https://github.com/user-attachments/assets/adcb243d-b739-44e3-af91-6c95e64a82a5"/>
@@ -72,7 +72,7 @@ UC3: View progress and motivation tools
 Diagram represents user viewing goal stats, system calculating streaks, and awarding badges.
 
 # Architecture 
-<img width="300px" src="https://github.com/user-attachments/assets/dc9e8373-4b1a-475b-a19d-a26076658256"/>
+<img width="500px" src="https://github.com/user-attachments/assets/dc9e8373-4b1a-475b-a19d-a26076658256"/>
 
 # UI Design
 
@@ -109,7 +109,7 @@ Enter the goal number: _
 ✔️ Progress logged successfully!
 Keep it up!!!
 
-# View Progress Screen
+## View Progress Screen
 [Vocabulary]
 - Total Completions: 12
 - Current Streak: 6 days
