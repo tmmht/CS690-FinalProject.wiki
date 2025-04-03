@@ -22,34 +22,34 @@ Encourage motivation with visual feedback like streaks and badges.
 
 # Use Cases & Functional Requirements
 ### UC1: Add and manage learning goals
-FR1: User can add a new learning goal (e.g., "Study English 10 mins daily")
+[FR1 – Add a new learning goal](https://github.com/tmmht/CS690-FinalProject/issues/3)
 
-FR2: User can specify frequency (daily/weekly), duration, and category
+[FR2 – Set frequency and duration of learning goals](https://github.com/tmmht/CS690-FinalProject/issues/4)
 
-FR3: User can edit or delete existing goals
+[FR3 – Edit or delete learning goals](https://github.com/tmmht/CS690-FinalProject/issues/5)
 
 ### UC2: Track daily learning progress
-FR4: User can log completion for a goal each day
+[FR4 – Log completion for a goal](https://github.com/tmmht/CS690-FinalProject/issues/6)
 
-FR5: System records timestamps for each log
+[FR5 – Record timestamps for logs](https://github.com/tmmht/CS690-FinalProject/issues/7)
 
-FR6: System maintains streaks for continuous completion
+[FR6 – Maintain streak counts](https://github.com/tmmht/CS690-FinalProject/issues/8)
 
 ### UC3: View progress and motivation tools
-FR7: User can view streak count per goal
+[FR7 – View streak count per goal](https://github.com/tmmht/CS690-FinalProject/issues/9)
 
-FR8: System awards achievement badges based on milestones (e.g., 7-day streak)
+[FR8 – Award achievement badges](https://github.com/tmmht/CS690-FinalProject/issues/10)
 
-FR9: User can view summary statistics (total days learned, current streaks, etc.)
+[FR9 – View summary statistics](https://github.com/tmmht/CS690-FinalProject/issues/11)
 
 # Non-Functional Requirements (NFR)
-NFR1: The user interface must be intuitive and text-based
+[NFR1 – Intuitive and text-based user interface](https://github.com/tmmht/CS690-FinalProject/issues/12)
 
-NFR2: System should provide motivational feedback with minimal effort (e.g., short messages)
+[NFR2 – Provide motivational feedback with minimal effort](https://github.com/tmmht/CS690-FinalProject/issues/13)
 
-NFR3: Data should persist across sessions without internet access
+[NFR3 – Persistent local storage without internet](https://github.com/tmmht/CS690-FinalProject/issues/14)
 
-NFR4: The app must provide reminders for incomplete goals
+[NFR4 – Reminder system for incomplete goals](https://github.com/tmmht/CS690-FinalProject/issues/15)
 
 # Constraints
 The system will be developed in C# using .NET 8
