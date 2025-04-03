@@ -38,14 +38,15 @@ Encourage motivation with visual feedback like streaks and badges.
 ### UC3: View progress and motivation tools
 [FR7 – View streak count per goal](https://github.com/tmmht/CS690-FinalProject/issues/9)
 
-[FR8 – Award achievement badges](https://github.com/tmmht/CS690-FinalProject/issues/10)
+[FR8 – Award achievement badges](https://github.com/tmmht/CS690-FinalProject/issues/10) (e.g., 7-day streak)
 
-[FR9 – View summary statistics](https://github.com/tmmht/CS690-FinalProject/issues/11)
+[FR9 – View summary statistics](https://github.com/tmmht/CS690-FinalProject/issues/11) (total days learned, current streaks, etc.)
+
 
 # Non-Functional Requirements (NFR)
 [NFR1 – Intuitive and text-based user interface](https://github.com/tmmht/CS690-FinalProject/issues/12)
 
-[NFR2 – Provide motivational feedback with minimal effort](https://github.com/tmmht/CS690-FinalProject/issues/13)
+[NFR2 – Provide motivational feedback with minimal effort](https://github.com/tmmht/CS690-FinalProject/issues/13) (e.g., short messages)
 
 [NFR3 – Persistent local storage without internet](https://github.com/tmmht/CS690-FinalProject/issues/14)
 
