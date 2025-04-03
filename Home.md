@@ -57,10 +57,10 @@ The system will be developed in C# using .NET 8
 
 
 # Domain Model 
-<img width="500px" src="https://github.com/user-attachments/assets/a417e986-ed5e-4bea-99af-6651c949c577"/>
+<img width="700px" src="https://github.com/user-attachments/assets/a417e986-ed5e-4bea-99af-6651c949c577"/>
 
 # Activity Diagrams
-<img width="300px" src="https://github.com/user-attachments/assets/adcb243d-b739-44e3-af91-6c95e64a82a5"/>
+<img width="500px" src="https://github.com/user-attachments/assets/adcb243d-b739-44e3-af91-6c95e64a82a5"/>
 
 UC1: Add and manage learning goals
 Diagram shows user entering goal details, frequency, category, saving to system.
