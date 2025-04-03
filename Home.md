@@ -54,6 +54,5 @@ NFR4: The app must provide reminders for incomplete goals
 # Constraints
 The system will be developed in C# using .NET 8
 
-The interface will be console-based only
 
 
