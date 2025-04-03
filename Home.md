@@ -22,7 +22,7 @@ Encourage motivation with visual feedback like streaks and badges.
 
 # Use Cases & Functional Requirements
 ### UC1: Add and manage learning goals
-[FR1 – Add a new learning goal](https://github.com/tmmht/CS690-FinalProject/issues/3)
+[FR1 – Add a new learning goal](https://github.com/tmmht/CS690-FinalProject/issues/3)  (e.g., "Study English 10 mins daily")
 
 [FR2 – Set frequency and duration of learning goals](https://github.com/tmmht/CS690-FinalProject/issues/4)
 
