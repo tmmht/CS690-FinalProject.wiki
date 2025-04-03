@@ -60,7 +60,7 @@ The system will be developed in C# using .NET 8
 <img src="https://github.com/user-attachments/assets/a417e986-ed5e-4bea-99af-6651c949c577"/>
 
 # Activity Diagrams
-<img src="https://github.com/user-attachments/assets/b68e8a97-6d46-4b7d-9aff-c3a76f16a0e5"/>
+<img src="https://github.com/user-attachments/assets/adcb243d-b739-44e3-af91-6c95e64a82a5"/>
 
 UC1: Add and manage learning goals
 Diagram shows user entering goal details, frequency, category, saving to system.
@@ -70,3 +70,8 @@ Diagram includes user selecting goal, marking it completed, system saving log, u
 
 UC3: View progress and motivation tools
 Diagram represents user viewing goal stats, system calculating streaks, and awarding badges.
+
+# Architecture 
+<img src="https://github.com/user-attachments/assets/dc9e8373-4b1a-475b-a19d-a26076658256"/>
+
+# UI Design
