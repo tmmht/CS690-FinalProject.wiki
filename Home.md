@@ -1,6 +1,6 @@
 # Scenario: A Day in the Life of Yuki
 
-## Morning
+###  Morning
 Yuki wakes up and checks her phone. The app reminds her: “5 minutes of English vocabulary practice today.” She smiles, opens her textbook, and sets a timer.
 
 ## Late Morning
