@@ -56,7 +56,4 @@ The system will be developed in C# using .NET 8
 
 The interface will be console-based only
 
-The system will not connect to external databases or APIs
-
-Data will be stored locally in files or serialized format
 
