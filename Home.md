@@ -3,16 +3,16 @@
 ###  Morning
 Yuki wakes up and checks her phone. The app reminds her: “5 minutes of English vocabulary practice today.” She smiles, opens her textbook, and sets a timer.
 
-## Late Morning
+### Late Morning
 On the train, Yuki listens to a podcast about productivity. “I should add this to my learning log,” she thinks, marking today’s listening practice as complete in the app.
 
-## Lunch
+### Lunch
 During lunch, a coworker mentions a coding challenge. Yuki remembers she planned to practice algorithms today but hasn’t done it yet. “I’ll get to it after dinner,” she promises herself.
 
-## Afternoon
+### Afternoon
 Busy with meetings, Yuki almost forgets. But the app notifies her: “Don’t forget your 15-minute coding goal!” She appreciates the reminder.
 
-## Evening
+### Evening
 Yuki logs in her coding time. She sees a 6-day streak next to “Coding” and feels motivated. “One more day and I’ll get my first achievement badge!” she says excitedly.
 
 # Business Requirements
@@ -21,21 +21,21 @@ Create a software system that helps users build and maintain consistent daily le
 Encourage motivation with visual feedback like streaks and badges.
 
 # Use Cases & Functional Requirements
-## UC1: Add and manage learning goals
+### UC1: Add and manage learning goals
 FR1: User can add a new learning goal (e.g., "Study English 10 mins daily")
 
 FR2: User can specify frequency (daily/weekly), duration, and category
 
 FR3: User can edit or delete existing goals
 
-## UC2: Track daily learning progress
+### UC2: Track daily learning progress
 FR4: User can log completion for a goal each day
 
 FR5: System records timestamps for each log
 
 FR6: System maintains streaks for continuous completion
 
-## UC3: View progress and motivation tools
+### UC3: View progress and motivation tools
 FR7: User can view streak count per goal
 
 FR8: System awards achievement badges based on milestones (e.g., 7-day streak)
