@@ -86,11 +86,12 @@ Diagram represents user viewing goal stats, system calculating streaks, and awar
 Select an option: _
 
 ## Add Goal Screen
+
 --- Add New Goal ---
-Enter Goal Name (e.g., Vocabulary Practice): ____________________
-Enter Category (e.g., Language, Coding): ____________________
-Frequency (Daily / Weekly): ________________
-Duration (in days): _______
+- Enter Goal Name (e.g., Vocabulary Practice): ____________________
+- Enter Category (e.g., Language, Coding): ____________________
+- Frequency (Daily / Weekly): ________________
+- Duration (in days): _______
 
 [1] Save
 [2] Cancel
