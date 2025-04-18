@@ -1,13 +1,13 @@
 SkillHabit is a console-based habit tracker written in C# using .NET 8. This document provides instructions for setting up, running, and testing the SkillHabit application in a local development environment.
 
----
+
 
 ## Prerequisites
 
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) must be installed
 - Git (optional, for cloning the repository)
 
----
+
 
 ## Project Structure
 
@@ -23,7 +23,7 @@ CS690-FinalProject/
 └── README.md
 ```
 
----
+
 
 ## Setup Instructions
 
@@ -40,7 +40,7 @@ cd CS690-FinalProject
 dotnet restore
 ```
 
----
+
 
 ## Running the Application
 
@@ -57,7 +57,7 @@ The application will display a console menu that allows users to:
 - Edit or delete goals
 - View achievement badges and motivational feedback
 
----
+
 
 ## Running Tests
 
@@ -68,7 +68,7 @@ dotnet test
 
 All unit tests will be executed, and results will be displayed in the terminal.
 
----
+
 
 ## Data Persistence
 
