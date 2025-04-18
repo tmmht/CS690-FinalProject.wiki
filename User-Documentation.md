@@ -17,8 +17,11 @@ Select an option:_
 --- Add New Goal ---
 
 Enter Goal Name:__________ (e.g. Vocabulary Practice,Coding Practice)
+
 Enter Category:__________
+
 Frequency (Daily/Weekly):__________
+
 Duration (in days):_
 
 
