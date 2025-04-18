@@ -67,9 +67,9 @@ Select goal number to edit:_
 
 ↓ e.g. select 1
 
-Edit name (Vocabulary Practice): ＿＿＿＿＿＿＿＿
-Edit frequency (Daily): ＿＿＿＿＿＿＿＿
-Edit duration (10): _
+- Edit name (Vocabulary Practice): ＿＿＿＿＿＿＿＿
+- Edit frequency (Daily): ＿＿＿＿＿＿＿＿
+- Edit duration (10): _
 
 ※ e.g. registering for Vocabulary Practice and Coding Practice
 
@@ -81,6 +81,7 @@ Edit duration (10): _
 Select goal number to delete:_
 
 ※ e.g. registering for Vocabulary Practice and Coding Practice
+
 ※ If you hit enter with an empty selection, you will get Invalid selection. and nothing will disappear.
 
 ## Select 6(View Summary Statistics)
