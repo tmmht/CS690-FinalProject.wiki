@@ -15,10 +15,10 @@ Select an option:_
 ## Select 1(Add New Learning Goal)
 
 --- Add New Goal ---
-* Enter Goal Name:__________ (e.g. Vocabulary Practice,Coding Practice)
-* Enter Category:__________
-* Frequency (Daily/Weekly):__________
-* Duration (in days):_
+- Enter Goal Name:__________ (e.g. Vocabulary Practice,Coding Practice)
+- Enter Category:__________
+- Frequency (Daily/Weekly):__________
+- Duration (in days):_
 
 
 ## Select 2(View Goals & Progress)
@@ -40,7 +40,7 @@ Select an option:_
 
 Press Enter to return to menu.
 
-※ e.g. Vocabulary Practice,Coding Practice
+※ e.g. registering for Vocabulary Practice and Coding Practice
 
 
 ## Select 3(Mark Goal as Completed)
@@ -50,11 +50,11 @@ Press Enter to return to menu.
 2. Coding Practice (🔥 1-day streak)
 Enter the goal number:_
 
-※ e.g. Vocabulary Practice,Coding Practice
-
 ↓
 
 Progress logged successfully! Keep it up!!!   or  You already marked this goal completed today.
+
+※ e.g. registering for Vocabulary Practice and Coding Practice
 
 
 ## Select 4(Edit Goal)
@@ -71,6 +71,7 @@ Edit name (Vocabulary Practice): ＿＿＿＿＿＿＿＿
 Edit frequency (Daily): ＿＿＿＿＿＿＿＿
 Edit duration (10): _
 
+※ e.g. registering for Vocabulary Practice and Coding Practice
 
 ## Select 5(Delete Goal)
 
@@ -79,7 +80,8 @@ Edit duration (10): _
 2. Coding Practice
 Select goal number to delete:_
 
-もしからのままエンターを押した場合はInvalid selection.となり、何も消えない。
+※ e.g. registering for Vocabulary Practice and Coding Practice
+※ If you hit enter with an empty selection, you will get Invalid selection. and nothing will disappear.
 
 ## Select 6(View Summary Statistics)
 
@@ -97,6 +99,9 @@ Select goal number to delete:_
 - Longest Streak: 1 days
 - Badges: None
 - Progress: [██        ] 20%
+
+※ e.g. registering for Vocabulary Practice and Coding Practice
+
 
 ## Select 7(Exit)
 
