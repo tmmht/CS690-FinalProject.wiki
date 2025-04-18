@@ -24,6 +24,7 @@ Select an option:_
 ## Select 2(View Goals & Progress)
 
 --- Your Goals ---
+
 [Vocabulary Practice]
 - Total Completions: 40
 - Current Streak: 7 days
@@ -58,8 +59,6 @@ Progress logged successfully! Keep it up!!!   or  You already marked this goal c
 
 
 ## Select 4(Edit Goal)
-
-4. Edit Goal
 
 1. Vocabulary Practice
 2. Coding Practice
