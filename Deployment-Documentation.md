@@ -79,12 +79,24 @@ All unit tests will be executed, and results will be displayed in the terminal.
 
 ## Versioning
 
-| Version | Features |
-|---------|----------|
-| v1.0.0  | Basic goal tracking: add, log, and view progress |
-| v2.0.0  | Modularization, unit tests, edit/delete goals, badges, streak progress, daily reminders |
+### Features (v1.0.0)
 
+- Add new learning goals
+- Set frequency (Daily/Weekly) and duration
+- Track completion and update streaks
+- View progress, total completions, and longest streak
+- Local data storage (no internet required)
+- Console UI with motivational messages
 
+### Features (v2.0.0)
+
+- Split logic: moved the Goal class into a dedicated Goal.cs file for clarity and separation of concerns.
+- Simplified Program.cs to handle only user interaction logic.
+- Added automated tests using xUnit for the Goal class to ensure correctness and reliability.
+- Created a Tests project to organize and manage unit tests.
+- Established a clean file structure to support modularity and testing.
+- Added xUnit tests to test the Goal class.
+- Introduced Tests project for structured testing.
 
 
 
