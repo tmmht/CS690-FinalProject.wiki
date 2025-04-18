@@ -75,7 +75,7 @@ All unit tests will be executed, and results will be displayed in the terminal.
 - User goals and logs are stored in `SkillHabit/data/goals.json`
 - All data is saved locally and the application works completely offline
 
----
+
 
 ## Versioning
 
@@ -84,7 +84,7 @@ All unit tests will be executed, and results will be displayed in the terminal.
 | v1.0.0  | Basic goal tracking: add, log, and view progress |
 | v2.0.0  | Modularization, unit tests, edit/delete goals, badges, streak progress, daily reminders |
 
----
+
 
 
 
