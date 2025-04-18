@@ -20,7 +20,7 @@
 * Input prompts: encourage correct user input (e.g., "Enter Goal Name:", "Select an option:").
 * Validation feedback: invalid inputs are met with friendly error messages like "Invalid selection."
 
-# Motivational Visuals
+## Motivational Visuals
 
 * Streaks are displayed using emojis like 🔥 and 🏅 to boost engagement.
 * Progress is visualized with text-based bars and percentage indicators: Progress: [██████    ] 60%
