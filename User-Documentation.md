@@ -65,7 +65,7 @@ Progress logged successfully! Keep it up!!!   or  You already marked this goal c
 2. Coding Practice
 Select goal number to edit:_
 
-↓ 1を選択した場合
+↓ e.g. select 1
 
 Edit name (Vocabulary Practice): ＿＿＿＿＿＿＿＿
 Edit frequency (Daily): ＿＿＿＿＿＿＿＿
@@ -86,6 +86,7 @@ Select goal number to delete:_
 ## Select 6(View Summary Statistics)
 
 --- Your Goals ---
+
 [Vocabulary Practice]
 - Total Completions: 40
 - Current Streak: 7 days
