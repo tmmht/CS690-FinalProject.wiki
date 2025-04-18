@@ -1,5 +1,3 @@
-# Deployment Documentation – SkillHabit
-
 SkillHabit is a console-based habit tracker written in C# using .NET 8. This document provides instructions for setting up, running, and testing the SkillHabit application in a local development environment.
 
 ---
