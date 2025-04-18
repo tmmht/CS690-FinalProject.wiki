@@ -15,6 +15,7 @@ Select an option:_
 ## Select 1(Add New Learning Goal)
 
 --- Add New Goal ---
+
 Enter Goal Name:__________ (e.g. Vocabulary Practice,Coding Practice)
 Enter Category:__________
 Frequency (Daily/Weekly):__________
