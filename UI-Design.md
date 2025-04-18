@@ -18,7 +18,7 @@
 
 * Consistent screen structure: each feature has its own clear section with proper titles.
 * Input prompts: encourage correct user input (e.g., "Enter Goal Name:", "Select an option:").
-* Validation feedback: invalid inputs are met with friendly error messages like "Invalid selection."
+* Validation feedback: invalid inputs are met with error messages like "Invalid selection."
 
 ## Motivational Visuals
 
