@@ -3,13 +3,13 @@
 ## Project Overview
 SkillHabit is a console-based habit tracking application developed using C# and .NET 8. It enables users to create, track, and manage small daily or weekly learning goals. The project follows a modular structure to improve readability and maintainability.
 
----
+
 
 ## Requirements
 - .NET 8 SDK
 - xUnit for testing
 
----
+
 
 ## File Structure
 ```
@@ -23,7 +23,7 @@ CS690-FinalProject/
 ├── README.md                # Project overview and instructions
 ```
 
----
+
 
 ## Modules
 
@@ -33,7 +33,7 @@ This file defines the `Goal` class, which includes properties such as `Name`, `C
 ### Program.cs
 Handles user interaction through console menus. Includes methods like `AddGoal()`, `EditGoal()`, `DeleteGoal()`, `ViewGoals()`, `MarkGoalCompleted()`, and `ShowReminders()`.
 
----
+
 
 ## Tests
 All tests are written using the xUnit framework and reside in the `Tests/` directory.
@@ -51,7 +51,7 @@ cd Tests
 dotnet test
 ```
 
----
+
 
 ## Development Guidelines
 - Follow C# naming conventions (PascalCase for classes/methods, camelCase for variables)
@@ -59,13 +59,12 @@ dotnet test
 - Add unit tests when new features are implemented
 - Validate user input gracefully (e.g., number checks)
 
----
+
 
 ## Future Improvements
 - Export data to external formats (CSV, PDF)
 - Add scheduling/reminder system
 - Add goal categories and tagging system
 
----
 
-For questions or contributions, please contact the project owner or submit a GitHub issue.
+
