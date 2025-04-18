@@ -49,6 +49,7 @@ Press Enter to return to menu.
 --- Mark Goal as Completed ---
 1. Vocabulary Practice (🔥 7-day streak)
 2. Coding Practice (🔥 1-day streak)
+
 Enter the goal number:_
 
 ↓
