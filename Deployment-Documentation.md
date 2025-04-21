@@ -42,8 +42,6 @@ Scroll down to the **"Assets"** section and download the available application p
    ```bash
    dotnet SkillHabit.dll
 
-
-
 ## Exiting the Application
 
 Press Ctrl + C in the terminal where the app is running
