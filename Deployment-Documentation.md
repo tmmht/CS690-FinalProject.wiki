@@ -45,7 +45,9 @@ Scroll down to the **"Assets"** section and download the available application p
 ## Exiting the Application
 
 Press Ctrl + C in the terminal where the app is running
+
 OR
+
 Navigate to the Exit option in the main menu using the arrow keys and press Enter.
 
 
