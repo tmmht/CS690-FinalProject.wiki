@@ -1,102 +1,61 @@
-SkillHabit is a console-based habit tracker written in C# using .NET 8. This document provides instructions for setting up, running, and testing the SkillHabit application in a local development environment.
+# 🚀 SkillHabit - Deployment Documentation
 
+## 📥 Download the Executable
 
+Go to the [Latest Release](https://github.com/georgehyde-dot/CS690-FinalProject/releases/latest) page of this repository.
 
-## Prerequisites
+Scroll down to the **"Assets"** section and download the available application package.
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) must be installed
-- Git (optional, for cloning the repository)
+> **Note:** This version assumes that you already have the **.NET Runtime (version 8 or later)** installed on your system.  
+> If not, install it from the official [.NET 8 Runtime Download](https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime).  
+> Make sure to select the runtime version appropriate for your OS (Windows/macOS/Linux).
 
+---
 
+## 🖥️ Running the Application
 
-## Project Structure
+### ✅ Requirements
 
+- [.NET Runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime)
+
+### 📦 Steps to Run
+
+1. **Extract the downloaded ZIP file.**
+
+2. **Open your terminal or command prompt:**
+   - **Windows**: Open `cmd` or `PowerShell`
+   - **macOS**: Open the `Terminal` app
+   - **Linux**: Use your preferred terminal emulator
+
+3. **Navigate to the extracted folder:**
+
+   ```bash
+   cd path/to/extracted/folder
+
+4. Go to the executable folder:
+```
+cd ./SkillHabit/bin/Release/net8.0
+```
+5.Run the application:
+```
+dotnet SkillHabit.dll
+```
+
+## Exiting the Application
+Press Ctrl + C in the terminal where the app is running
+OR
+
+Navigate to the Exit option in the main menu using the arrow keys and press Enter.
+
+# Project Structure
 ```
 CS690-FinalProject/
 ├── SkillHabit/             ← Main application
 │   ├── Program.cs
 │   └── Goal.cs
-├── Tests/                  ← xUnit test project
+├── Tests/                  ← Unit tests using xUnit
 │   ├── GoalTests.cs
 │   └── Tests.csproj
 ├── SkillHabit.sln
 └── README.md
 ```
-
-
-
-## Setup Instructions
-
-### 1. Clone the repository (or download and unzip it)
-
-```bash
-git clone https://github.com/tmmht/CS690-FinalProject.git
-cd CS690-FinalProject
-```
-
-### 2. Restore dependencies (required only once)
-
-```bash
-dotnet restore
-```
-
-
-
-## Running the Application
-
-```bash
-cd SkillHabit
-dotnet run
-```
-
-The application will display a console menu that allows users to:
-
-- Add new learning goals
-- Track daily/weekly progress
-- View progress, current and longest streaks
-- Edit or delete goals
-- View achievement badges and motivational feedback
-
-
-
-## Running Tests
-
-```bash
-cd Tests
-dotnet test
-```
-
-All unit tests will be executed, and results will be displayed in the terminal.
-
-
-
-## Data Persistence
-
-- User goals and logs are stored in `SkillHabit/data/goals.json`
-- All data is saved locally and the application works completely offline
-
-
-
-## Versioning
-
-### Features (v1.0.0)
-
-- Add new learning goals
-- Set frequency (Daily/Weekly) and duration
-- Track completion and update streaks
-- View progress, total completions, and longest streak
-- Local data storage (no internet required)
-- Console UI with motivational messages
-
-### Features (v2.0.0)
-
-- Split logic: moved the Goal class into a dedicated Goal.cs file for clarity and separation of concerns.
-- Simplified Program.cs to handle only user interaction logic.
-- Added automated tests using xUnit for the Goal class to ensure correctness and reliability.
-- Created a Tests project to organize and manage unit tests.
-- Established a clean file structure to support modularity and testing.
-- Added xUnit tests to test the Goal class.
-- Introduced Tests project for structured testing.
-
-
-
