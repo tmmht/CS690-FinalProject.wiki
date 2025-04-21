@@ -38,6 +38,7 @@ Scroll down to the **"Assets"** section and download the available application p
    cd ./SkillHabit/bin/Release/net8.0
 
 5.Run the application:
+
    ```bash
    dotnet SkillHabit.dll
 
@@ -50,16 +51,19 @@ OR
 
 Navigate to the Exit option in the main menu using the arrow keys and press Enter.
 
-# Project Structure
+
+
+## Project Structure
 
 ```
 CS690-FinalProject/
 ├── SkillHabit/             ← Main application
 │   ├── Program.cs
 │   └── Goal.cs
-├── Tests/                  ← Unit tests using xUnit
+├── Tests/                  ← xUnit test project
 │   ├── GoalTests.cs
 │   └── Tests.csproj
 ├── SkillHabit.sln
 └── README.md
 ```
+
