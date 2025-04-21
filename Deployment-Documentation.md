@@ -37,7 +37,7 @@ Scroll down to the **"Assets"** section and download the available application p
    ```bash
    cd ./SkillHabit/bin/Release/net8.0
 
-5.Run the application:
+5. Run the application:
 
    ```bash
    dotnet SkillHabit.dll
