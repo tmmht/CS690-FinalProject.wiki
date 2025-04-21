@@ -26,20 +26,12 @@ CS690-FinalProject/
 
 ## Setup Instructions
 
-### 1. Clone the repository (or download and unzip it)
+### Clone the repository (or download and unzip it)
 
 ```bash
 git clone https://github.com/tmmht/CS690-FinalProject.git
 cd CS690-FinalProject
 ```
-
-### 2. Restore dependencies (required only once)
-
-```bash
-dotnet restore
-```
-
-
 
 ## Running the Application
 
