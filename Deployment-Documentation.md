@@ -14,9 +14,9 @@
 
 2. Open your terminal or command prompt:
 
-Windows: Open cmd or PowerShell
-macOS: Open the Terminal app
-Linux: Use your preferred terminal emulator
+* Windows: Open cmd or PowerShell
+* macOS: Open the Terminal app
+* Linux: Use your preferred terminal emulator
 
 3. Navigate to the extracted folder:
 
