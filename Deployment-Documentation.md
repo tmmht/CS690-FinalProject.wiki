@@ -1,7 +1,7 @@
 
 ## Download the Executable
 
-Go to the [Latest Release](https://github.com/georgehyde-dot/CS690-FinalProject/releases/latest) page of this repository.
+Go to the [Latest Release](https://github.com/tmmht/CS690-FinalProject/releases/latest) page of this repository.
 
 Scroll down to the **"Assets"** section and download the available application package.
 
