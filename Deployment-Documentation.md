@@ -1,6 +1,6 @@
-# 🚀 SkillHabit - Deployment Documentation
+# SkillHabit - Deployment Documentation
 
-## 📥 Download the Executable
+## Download the Executable
 
 Go to the [Latest Release](https://github.com/georgehyde-dot/CS690-FinalProject/releases/latest) page of this repository.
 
