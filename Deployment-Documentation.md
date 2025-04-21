@@ -1,4 +1,3 @@
-# SkillHabit - Deployment Documentation
 
 ## Download the Executable
 
