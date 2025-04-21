@@ -3,68 +3,100 @@
 ## Project Overview
 SkillHabit is a console-based habit tracking application developed using C# and .NET 8. It enables users to create, track, and manage small daily or weekly learning goals. The project follows a modular structure to improve readability and maintainability.
 
+## Prerequisites
 
+- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) must be installed
+- Git (optional, for cloning the repository)
 
-## Requirements
-- .NET 8 SDK
-- xUnit for testing
+## Project Structure
 
-
-
-## File Structure
 ```
 CS690-FinalProject/
-├── SkillHabit/              # Main application
-│   ├── Program.cs           # Console UI and logic controller
-│   └── Goal.cs              # Model representing a learning goal
-├── Tests/                   # Unit tests
-│   ├── Tests.csproj         # xUnit test project
-│   └── GoalTests.cs         # Unit tests for the Goal class
-├── README.md                # Project overview and instructions
+├── SkillHabit/             ← Main application
+│   ├── Program.cs
+│   └── Goal.cs
+├── Tests/                  ← xUnit test project
+│   ├── GoalTests.cs
+│   └── Tests.csproj
+├── SkillHabit.sln
+└── README.md
 ```
 
 
 
-## Modules
+## Setup Instructions
 
-### Goal.cs
-This file defines the `Goal` class, which includes properties such as `Name`, `Category`, `Frequency`, and logic-related properties like `TotalCompletions`, `CurrentStreak`, and `CompletionDates`.
+### 1. Clone the repository (or download and unzip it)
 
-### Program.cs
-Handles user interaction through console menus. Includes methods like `AddGoal()`, `EditGoal()`, `DeleteGoal()`, `ViewGoals()`, `MarkGoalCompleted()`, and `ShowReminders()`.
+```bash
+git clone https://github.com/tmmht/CS690-FinalProject.git
+cd CS690-FinalProject
+```
+
+### 2. Restore dependencies (required only once)
+
+```bash
+dotnet restore
+```
 
 
 
-## Tests
-All tests are written using the xUnit framework and reside in the `Tests/` directory.
+## Running the Application
 
-### GoalTests.cs
-Includes tests for:
-- Property initialization
-- Streak logic
-- Completion behavior
-- Edge cases (e.g., repeated completions)
+```bash
+cd SkillHabit
+dotnet run
+```
 
-To run the tests:
+The application will display a console menu that allows users to:
+
+- Add new learning goals
+- Track daily/weekly progress
+- View progress, current and longest streaks
+- Edit or delete goals
+- View achievement badges and motivational feedback
+
+
+
+## Running Tests
+
 ```bash
 cd Tests
 dotnet test
 ```
 
-
-
-## Development Guidelines
-- Follow C# naming conventions (PascalCase for classes/methods, camelCase for variables)
-- Keep business logic in the `Goal` model and user interaction in `Program.cs`
-- Add unit tests when new features are implemented
-- Validate user input gracefully (e.g., number checks)
+All unit tests will be executed, and results will be displayed in the terminal.
 
 
 
-## Future Improvements
-- Export data to external formats (CSV, PDF)
-- Add scheduling/reminder system
-- Add goal categories and tagging system
+## Data Persistence
+
+- User goals and logs are stored in `SkillHabit/data/goals.json`
+- All data is saved locally and the application works completely offline
+
+
+
+## Versioning
+
+### Features (v1.0.0)
+
+- Add new learning goals
+- Set frequency (Daily/Weekly) and duration
+- Track completion and update streaks
+- View progress, total completions, and longest streak
+- Local data storage (no internet required)
+- Console UI with motivational messages
+
+### Features (v2.0.0)
+
+- Split logic: moved the Goal class into a dedicated Goal.cs file for clarity and separation of concerns.
+- Simplified Program.cs to handle only user interaction logic.
+- Added automated tests using xUnit for the Goal class to ensure correctness and reliability.
+- Created a Tests project to organize and manage unit tests.
+- Established a clean file structure to support modularity and testing.
+- Added xUnit tests to test the Goal class.
+- Introduced Tests project for structured testing.
+
 
 
 
