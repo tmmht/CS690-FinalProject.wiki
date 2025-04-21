@@ -48,22 +48,8 @@ Scroll down to the **"Assets"** section and download the available application p
 
 Press Ctrl + C in the terminal where the app is running
 OR
-
 Navigate to the Exit option in the main menu using the arrow keys and press Enter.
 
 
 
-## Project Structure
-
-```
-CS690-FinalProject/
-├── SkillHabit/             ← Main application
-│   ├── Program.cs
-│   └── Goal.cs
-├── Tests/                  ← xUnit test project
-│   ├── GoalTests.cs
-│   └── Tests.csproj
-├── SkillHabit.sln
-└── README.md
-```
 
