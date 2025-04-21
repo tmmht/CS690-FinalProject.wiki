@@ -28,7 +28,6 @@
    ```bash
    dotnet SkillHabit.dll
 
-
 ## Exiting the Application
 
 Press Ctrl + C in the terminal where the app is running.
