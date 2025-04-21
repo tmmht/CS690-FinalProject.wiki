@@ -12,13 +12,13 @@ Scroll down to the **"Assets"** section and download the available application p
 
 ---
 
-## 🖥️ Running the Application
+## Running the Application
 
-### ✅ Requirements
+### Requirements
 
 - [.NET Runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime)
 
-### 📦 Steps to Run
+### Steps to Run
 
 1. **Extract the downloaded ZIP file.**
 
@@ -33,13 +33,14 @@ Scroll down to the **"Assets"** section and download the available application p
    cd path/to/extracted/folder
 
 4. Go to the executable folder:
-```
-cd ./SkillHabit/bin/Release/net8.0
-```
+
+   ```bash
+   cd ./SkillHabit/bin/Release/net8.0
+
 5.Run the application:
-```
-dotnet SkillHabit.dll
-```
+   ```bash
+   dotnet SkillHabit.dll
+
 
 ## Exiting the Application
 Press Ctrl + C in the terminal where the app is running
