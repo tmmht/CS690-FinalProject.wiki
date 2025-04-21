@@ -19,27 +19,27 @@ Scroll down to the **"Assets"** section and download the available application p
 
 ### Steps to Run
 
-1. **Extract the downloaded ZIP file.**
+1. Download and extract SkillHabit.zip
 
-2. **Open your terminal or command prompt:**
-   - **Windows**: Open `cmd` or `PowerShell`
-   - **macOS**: Open the `Terminal` app
-   - **Linux**: Use your preferred terminal emulator
+* Go to the [Releases page](https://github.com/your-repo/releases/latest) and download SkillHabit.zip.
+* Extract the ZIP file to any folder on your system.
 
-3. **Navigate to the extracted folder:**
+2. Open your terminal or command prompt:
+
+Windows: Open cmd or PowerShell
+macOS: Open the Terminal app
+Linux: Use your preferred terminal emulator
+
+3. Navigate to the extracted folder:
 
    ```bash
-   cd path/to/extracted/folder
-
-4. Go to the executable folder:
-
-   ```bash
-   cd ./SkillHabit/bin/Release/net8.0
-
-5. Run the application:
+   cd path/to/SkillHabit
+   
+4. Run the application:
 
    ```bash
    dotnet SkillHabit.dll
+
 
 ## Exiting the Application
 
