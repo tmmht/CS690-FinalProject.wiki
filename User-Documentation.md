@@ -23,8 +23,6 @@ Select an option:_
 
 ## Select 2(View Goals & Progress)
 
-You can see Your Goals registered in Select 1
-
 
 
 --- Your Goals ---
@@ -65,7 +63,6 @@ Progress logged successfully! Keep it up!!!   or  You already marked this goal c
 
 ## Select 4(Edit Goal)
 
-You can edit Your Goal that you have registered.
 
 
 1. Vocabulary Practice
@@ -83,7 +80,7 @@ Select goal number to edit:_
 
 ## Select 5(Delete Goal)
 
-Your Goal registered can be deleted.
+
 
 --- Delete Goal ---
 1. Vocabulary Practice
