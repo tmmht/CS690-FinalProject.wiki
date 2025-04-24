@@ -83,6 +83,8 @@ Select goal number to edit:_
 
 ## Select 5(Delete Goal)
 
+Your Goal registered can be deleted.
+
 --- Delete Goal ---
 1. Vocabulary Practice
 2. Coding Practice
