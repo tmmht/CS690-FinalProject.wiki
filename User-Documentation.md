@@ -23,6 +23,8 @@ Select an option:_
 
 ## Select 2(View Goals & Progress)
 
+* You can see Your Goals registered in Select 1
+
 --- Your Goals ---
 
 [Vocabulary Practice]
