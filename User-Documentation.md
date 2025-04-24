@@ -67,6 +67,7 @@ Progress logged successfully! Keep it up!!!   or  You already marked this goal c
 
 1. Vocabulary Practice
 2. Coding Practice
+
 Select goal number to edit:_
 
 ↓ e.g. select 1
